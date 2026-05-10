@@ -1,0 +1,9 @@
+{
+  "name": "bigtunes-wilbert-ready",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 3000"
+  },
+  "notes": "Static Wilbert-ready split. Next.js migration instructions are in docs/CLAUDE_NEXT_STEPS.md"
+}
